@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Car Salon – Premium Car & Bike Detailing Studio in Asansol. Luxury car washing, detailing, steam wash, interior cleaning and more. Your Car Deserves Better." />
+  <meta name="keywords" content="Car Detailing Asansol, Premium Car Washing, Bike Detailing, Steam Wash, Interior Cleaning, Automotive Detailing Studio, Car Salon" />
+  <meta property="og:title" content="Car Salon – Your Car Deserves Better" />
+  <meta property="og:description" content="Premium Car & Bike Detailing Studio in Asansol. Luxury automotive care, advanced detailing, and steam wash services." />
+  <meta property="og:type" content="website" />
+  <title>Car Salon | Premium Detailing Studio – Asansol</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-cs">CS</span>
+        <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+        <span class="loader-tagline">Your Car Deserves Better</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text">CAR <span class="logo-accent">SALON</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/917407971178?text=Hello%20Car%20Salon%2C%20I%20want%20to%20book%20a%20detailing%20service." target="_blank" class="nav-cta">Book Now</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920&q=80" alt="Luxury car" class="hero-img" loading="eager" />
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient"></div>
+    </div>
+
+    <!-- Floating light streaks -->
+    <div class="light-streaks">
+      <div class="streak s1"></div>
+      <div class="streak s2"></div>
+      <div class="streak s3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+        <span class="badge-dot"></span> Asansol's Premier Detailing Studio
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+        <span class="title-line">Premium</span>
+        <span class="title-line accent-line">Detailing &</span>
+        <span class="title-line">Washing Experience</span>
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="600">Your Car Deserves Better</p>
+      <div class="hero-btns" data-aos="fade-up" data-aos-delay="800">
+        <a href="https://wa.me/917407971178?text=Hello%20Car%20Salon%2C%20I%20want%20to%20book%20a%20detailing%20service." target="_blank" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Book on WhatsApp
+        </a>
+        <a href="tel:+917407971178" class="btn btn-outline">
+          <i class="fas fa-phone"></i> Contact Now
+        </a>
+        <a href="#services" class="btn btn-ghost">
+          Explore Services <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="section-label" data-aos="fade-right">About Us</div>
+      <div class="about-grid">
+        <div class="about-images" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Car detailing" loading="lazy" />
+            <div class="img-glow"></div>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Premium garage" loading="lazy" />
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-delay="200">
+          <h2 class="section-title">Where Precision <br/><span class="text-accent">Meets Passion</span></h2>
+          <p class="about-text">Car Salon is Asansol's most elite automotive detailing studio — built for those who refuse to settle for anything less than perfection. We treat every vehicle like a masterpiece, applying advanced techniques, premium products, and unrivalled craftsmanship to deliver results that leave you speechless.</p>
+          <p class="about-text">Located in Chelidanga, G. Road, Asansol, our studio is equipped with state-of-the-art tools and staffed by detailing experts who live and breathe automotive excellence.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="2000">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Cars Detailed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="500">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Bikes Serviced</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+              <span class="stat-label">Satisfaction Rate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services" id="services">
+    <div class="section-container">
+      <div class="section-label" data-aos="fade-right">What We Offer</div>
+      <h2 class="section-title centered" data-aos="fade-up">Our <span class="text-accent">Services</span></h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="100">Every service engineered for absolute perfection</p>
+      <div class="services-grid">
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-car-wash"></i></div>
+          <h3>Car Washing</h3>
+          <p>Deep exterior cleanse using pH-balanced premium soaps. Every surface meticulously cleaned and dried to a spotless finish.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="60">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-star"></i></div>
+          <h3>Car Detailing</h3>
+          <p>Full professional detailing — paint correction, decontamination, clay bar, and machine polish for showroom perfection.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-motorcycle"></i></div>
+          <h3>Bike Washing</h3>
+          <p>Precision exterior wash for all bike types — sports, cruisers, commuters — leaving every surface gleaming.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="180">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Bike Detailing</h3>
+          <p>Chrome polishing, frame degreasing, and protective coating — your bike transformed to factory-fresh condition.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-wind"></i></div>
+          <h3>Steam Wash</h3>
+          <p>High-pressure steam cleaning that penetrates every crevice — kills bacteria, removes stains, and sanitizes deeply.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-couch"></i></div>
+          <h3>Interior Cleaning</h3>
+          <p>Comprehensive interior refresh — vacuuming, wipe-down, dashboard, console, and door panel treatment.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="360">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-gem"></i></div>
+          <h3>Interior Deep Clean</h3>
+          <p>Full interior detailing with shampoo extraction, leather conditioning, stain removal, and odor elimination.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="420">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-circle-dot"></i></div>
+          <h3>Polish</h3>
+          <p>Multi-stage machine polishing to eliminate swirl marks, oxidation, and micro-scratches — unveiling mirror-like gloss.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="480">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+          <h3>AC Vent Cleaning</h3>
+          <p>Deep cleaning of all AC vents and ducts — improving air quality, eliminating bacteria, and restoring airflow efficiency.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="540">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-spray-can"></i></div>
+          <h3>Under Body Paint</h3>
+          <p>Protective anti-corrosion coating applied to the underbody — defending against rust, road debris, and moisture.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fas fa-fire-flame-curved"></i></div>
+          <h3>Silencer Coating</h3>
+          <p>Heat-resistant ceramic coating applied to exhaust silencers — reducing heat, preventing corrosion, and enhancing appearance.</p>
+          <div class="card-line"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="why-us" id="why">
+    <div class="why-bg">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80" alt="Supercar" loading="lazy" />
+      <div class="why-overlay"></div>
+    </div>
+    <div class="section-container">
+      <div class="section-label" data-aos="fade-right">Our Edge</div>
+      <h2 class="section-title centered" data-aos="fade-up">Why Choose <span class="text-accent">Car Salon</span></h2>
+      <div class="why-grid">
+        <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="why-icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Professional Experts</h3>
+          <p>Trained detailing specialists with years of hands-on experience on luxury vehicles.</p>
+          <div class="why-progress"><div class="progress-bar" data-width="95"></div></div>
+          <span class="progress-label">Expertise Level: 95%</span>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-icon"><i class="fas fa-flask"></i></div>
+          <h3>Premium Products</h3>
+          <p>Only the finest imported detailing compounds, coatings, and cleaning agents used on your vehicle.</p>
+          <div class="why-progress"><div class="progress-bar" data-width="100"></div></div>
+          <span class="progress-label">Product Quality: 100%</span>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-icon"><i class="fas fa-microchip"></i></div>
+          <h3>Advanced Technology</h3>
+          <p>State-of-the-art equipment including machine polishers, steam systems, and precision tools.</p>
+          <div class="why-progress"><div class="progress-bar" data-width="90"></div></div>
+          <span class="progress-label">Technology: 90%</span>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="why-icon"><i class="fas fa-magnifying-glass"></i></div>
+          <h3>Attention to Detail</h3>
+          <p>No spot is overlooked. We obsess over every millimetre to ensure flawless results every time.</p>
+          <div class="why-progress"><div class="progress-bar" data-width="98"></div></div>
+          <span class="progress-label">Precision: 98%</span>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="why-icon"><i class="fas fa-heart"></i></div>
+          <h3>Customer Satisfaction</h3>
+          <p>Our 98% satisfaction rate speaks for itself. We don't stop until you're completely blown away.</p>
+          <div class="why-progress"><div class="progress-bar" data-width="98"></div></div>
+          <span class="progress-label">Satisfaction: 98%</span>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="why-icon"><i class="fas fa-crown"></i></div>
+          <h3>Luxury Experience</h3>
+          <p>From the moment you arrive, you'll experience the Car Salon difference — premium, professional, unforgettable.</p>
+          <div class="why-progress"><div class="progress-bar" data-width="100"></div></div>
+          <span class="progress-label">Experience: 100%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="gallery">
+    <div class="section-container">
+      <div class="section-label" data-aos="fade-right">Our Work</div>
+      <h2 class="section-title centered" data-aos="fade-up">Before &amp; After <span class="text-accent">Gallery</span></h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="100">See the transformation — raw to refined</p>
+
+      <!-- Filter Buttons -->
+      <div class="gallery-filters" data-aos="fade-up" data-aos-delay="200">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cars">Cars</button>
+        <button class="filter-btn" data-filter="bikes">Bikes</button>
+        <button class="filter-btn" data-filter="interiors">Interiors</button>
+        <button class="filter-btn" data-filter="detailing">Detailing</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-category="cars" data-aos="zoom-in" data-aos-delay="0">
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80" alt="Car detail" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Premium Detailing</span></div>
+        </div>
+        <div class="gallery-item" data-category="detailing" data-aos="zoom-in" data-aos-delay="60">
+          <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80" alt="Car wash" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Steam Wash</span></div>
+        </div>
+        <div class="gallery-item" data-category="bikes" data-aos="zoom-in" data-aos-delay="120">
+          <img src="https://images.unsplash.com/photo-1558980394-0a06c4631733?w=600&q=80" alt="Superbike" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Bike Detailing</span></div>
+        </div>
+        <div class="gallery-item" data-category="interiors" data-aos="zoom-in" data-aos-delay="180">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80" alt="Car interior" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Interior Detailing</span></div>
+        </div>
+        <div class="gallery-item" data-category="cars" data-aos="zoom-in" data-aos-delay="240">
+          <img src="https://images.unsplash.com/photo-1621993202258-f2c3e4a1ec71?w=600&q=80" alt="Luxury car" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Full Polish</span></div>
+        </div>
+        <div class="gallery-item" data-category="detailing" data-aos="zoom-in" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1591543620767-582b2e76369e?w=600&q=80" alt="Car detailing" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Paint Correction</span></div>
+        </div>
+        <div class="gallery-item" data-category="interiors" data-aos="zoom-in" data-aos-delay="360">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=80" alt="Interior" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Interior Deep Clean</span></div>
+        </div>
+        <div class="gallery-item" data-category="bikes" data-aos="zoom-in" data-aos-delay="420">
+          <img src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?w=600&q=80" alt="Bike detail" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Bike Polish</span></div>
+        </div>
+        <div class="gallery-item" data-category="cars" data-aos="zoom-in" data-aos-delay="480">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80" alt="Sports car" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i><span>Showroom Finish</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+        <img src="" alt="Gallery preview" id="lightboxImg" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="reviews" id="reviews">
+    <div class="section-container">
+      <div class="section-label" data-aos="fade-right">Client Stories</div>
+      <h2 class="section-title centered" data-aos="fade-up">What Our <span class="text-accent">Clients Say</span></h2>
+
+      <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="200">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Absolutely mind-blowing service! My BMW X5 looks better than the day I bought it. The detailing team at Car Salon is on a completely different level. Every single detail was perfect."</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar"><span>RK</span></div>
+                <div class="reviewer-info">
+                  <strong>Rahul Kumar</strong>
+                  <span>BMW X5 Owner, Asansol</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Got my Yamaha R15 detailed here — the chrome is blinding and the tank looks like a mirror. These guys genuinely care about their work. Will never go anywhere else. 10/10!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar"><span>SK</span></div>
+                <div class="reviewer-info">
+                  <strong>Sourav Khatua</strong>
+                  <span>Yamaha R15 Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"The interior deep clean they did on my Creta is INSANE. I didn't think it could look this fresh. Smells brand new, every corner spotless. Truly world-class service right here in Asansol!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar"><span>PM</span></div>
+                <div class="reviewer-info">
+                  <strong>Priya Mishra</strong>
+                  <span>Hyundai Creta Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Steam wash completely transformed my old Fortuner. Years of grime gone in a single session. The team is professional, courteous, and genuinely passionate. Car Salon is the real deal."</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar"><span>AD</span></div>
+                <div class="reviewer-info">
+                  <strong>Aniket Das</strong>
+                  <span>Toyota Fortuner Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Brought my KTM Duke for full detailing. The result was jaw-dropping — every bolt polished, every surface gleaming. Car Salon is where passion meets craftsmanship. Highly recommended!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar"><span>VG</span></div>
+                <div class="reviewer-info">
+                  <strong>Vikram Ghosh</strong>
+                  <span>KTM Duke 390 Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-label" data-aos="fade-right">Get In Touch</div>
+      <h2 class="section-title centered" data-aos="fade-up">Book Your <span class="text-accent">Session</span></h2>
+      <div class="contact-grid">
+
+        <!-- Form -->
+        <div class="contact-form-wrap" data-aos="fade-right" data-aos-delay="100">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="formName" placeholder="Your Name" required />
+              <label for="formName">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="formPhone" placeholder="Phone Number" required />
+              <label for="formPhone">Phone Number</label>
+            </div>
+            <div class="form-group">
+              <select id="formService">
+                <option value="" disabled selected>Select Service</option>
+                <option>Car Washing</option>
+                <option>Car Detailing</option>
+                <option>Bike Washing</option>
+                <option>Bike Detailing</option>
+                <option>Steam Wash</option>
+                <option>Interior Cleaning</option>
+                <option>Interior Deep Cleaning</option>
+                <option>Polish</option>
+                <option>AC Vent Cleaning</option>
+                <option>Under Body Paint</option>
+                <option>Silencer Coating</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" rows="4" placeholder="Additional Message"></textarea>
+              <label for="formMessage">Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary full-btn">
+              <i class="fab fa-whatsapp"></i> Send via WhatsApp
+            </button>
+          </form>
+        </div>
+
+        <!-- Info + Map -->
+        <div class="contact-info-wrap" data-aos="fade-left" data-aos-delay="200">
+          <div class="contact-info-cards">
+            <a href="tel:+917407971178" class="info-card">
+              <div class="info-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span>Call Us</span>
+                <strong>+91 7407971178</strong>
+              </div>
+            </a>
+            <a href="https://wa.me/917407971178?text=Hello%20Car%20Salon%2C%20I%20want%20to%20book%20a%20detailing%20service." target="_blank" class="info-card">
+              <div class="info-icon whatsapp-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <span>WhatsApp</span>
+                <strong>+91 7407971178</strong>
+              </div>
+            </a>
+            <div class="info-card no-link">
+              <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <span>Location</span>
+                <strong>Chelidanga, G. Road, Asansol</strong>
+              </div>
+            </div>
+            <div class="info-card no-link">
+              <div class="info-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <span>Working Hours</span>
+                <strong>Mon–Sun: 8:00 AM – 8:00 PM</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Map -->
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3649.2!2d86.95!3d23.68!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f71f4a5b7b7b7b%3A0x0!2sChelidanga%2C%20Asansol%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+              width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Car Salon Location">
+            </iframe>
+            <a href="https://maps.google.com/?q=Chelidanga+Asansol+West+Bengal" target="_blank" class="btn btn-outline map-btn">
+              <i class="fas fa-diamond-turn-right"></i> Get Directions
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">CAR <span class="logo-accent">SALON</span></span>
+        <p>Your Car Deserves Better</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/917407971178" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:+917407971178" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-services">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Car Washing</a></li>
+          <li><a href="#services">Car Detailing</a></li>
+          <li><a href="#services">Bike Detailing</a></li>
+          <li><a href="#services">Steam Wash</a></li>
+          <li><a href="#services">Interior Cleaning</a></li>
+          <li><a href="#services">Polish</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-location-dot"></i> Chelidanga, G. Road, Asansol</p>
+        <p><i class="fas fa-phone"></i> +91 7407971178</p>
+        <p><i class="fab fa-whatsapp"></i> +91 7407971178</p>
+        <a href="https://wa.me/917407971178?text=Hello%20Car%20Salon%2C%20I%20want%20to%20book%20a%20detailing%20service." target="_blank" class="btn btn-primary footer-cta">
+          <i class="fab fa-whatsapp"></i> Book Now
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Car Salon. All rights reserved. | Chelidanga, Asansol</p>
+      <p>Crafted with <i class="fas fa-heart" style="color:#C1121F"></i> for perfectionists</p>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING WHATSAPP ========== -->
+  <a href="https://wa.me/917407971178?text=Hello%20Car%20Salon%2C%20I%20want%20to%20book%20a%20detailing%20service."
+     target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="Javascript.js"></script>
+</body>
+</html>
